@@ -4,6 +4,6 @@ slug  : wireless-energy
 seal  : c49c5b74953f5d7e177a95f04c7151ea9dea68f29da79b67335d471fd8c046fa
 prev  : b18819dcd832f09497fd83609b9cd70bf18ecb1e02535441b313961789d16e19
 link  : 997c3fc5bbb97cf69d8f93bb929b55254e5b4725616cd6a6b091b9bc0dcc260c
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
